@@ -1,0 +1,10 @@
+# Wins
+
+The challenges, bugs, technologies and problems I've worked through, so I can point to things I've actually done. Newest first. One line per win is enough.
+
+| Date | Win | What I worked through or learned |
+|---|---|---|
+| 2026-12-23 | Created the Tech Radar repo with its first docs | Kept the build going on a long day |
+| 2026-12-23 | Cut 32+ candidates to 24 entries, each with a ring and a why | Choosing what to leave out is part of the design |
+| 2026-12-22 | Locked the MVP cut-line and defined 4 rings and 4 quadrants | A platform is what my live app runs on, a tool is what I use to build it |
+| 2026-12-21 | Wrote the vision and 5 user stories | Constant maintenance would kill this tool, so the MVP stays tiny |
