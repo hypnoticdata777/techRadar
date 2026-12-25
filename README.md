@@ -8,10 +8,10 @@ Tech Radar shows me, at a glance, what to adopt, trial, assess or hold, so my re
 
 ### MVP
 
-1. As Carlos, I want to open a colored radar with quadrants and rings, so I can see where my focus goes right now.
-2. As Carlos, I want to filter by ring (e.g. Adopt), so I see only those items across all quadrants.
-3. As Carlos, I want to add an entry with quadrant, ring and why, so it's on the radar.
-4. As Carlos, I want to move an entry between rings and log the date and reason, so its history is kept.
+1. I want to open a colored radar with quadrants and rings, so I can see where my focus goes right now.
+2. I want to filter by ring (e.g. Adopt), so I see only those items across all quadrants.
+3. I want to add an entry with quadrant, ring and why, so it's on the radar.
+4. I want to move an entry between rings and log the date and reason, so its history is kept.
 
 ### Later
 
