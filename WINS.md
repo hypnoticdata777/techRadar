@@ -8,3 +8,4 @@ The challenges, bugs, technologies and problems I've worked through, so I can po
 | 2026-12-23 | Cut 32+ candidates to 24 entries, each with a ring and a why | Choosing what to leave out is part of the design |
 | 2026-12-22 | Locked the MVP cut-line and defined 4 rings and 4 quadrants | A platform is what my live app runs on, a tool is what I use to build it |
 | 2026-12-21 | Wrote the vision and 5 user stories | Constant maintenance would kill this tool, so the MVP stays tiny |
+| 2026-12-24 | Mapped the MVP into 5 phases and decided what goes on every radar card | The ring shows how committed I am, not how good I am |
