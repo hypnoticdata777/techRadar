@@ -65,3 +65,27 @@ Move-Item docs/adr/COMMANDS.md docs/
 Press `Ctrl+Shift+V` with a .md file open.
 - **What it does:** shows the file formatted, close to how GitHub shows it.
 - **Why I used it:** to check that my wins table worked.
+
+## Compare two lists (PowerShell)
+```powershell
+Compare-Object $cards.id $private.id -CaseSensitive
+```
+- **What it does:** prints only the differences between two lists.
+- **Why I used it:** to check that every public card has its private match.
+- **What I saw:** nothing, which means they match.
+
+## Create a file (PowerShell)
+```powershell
+ni script.js
+```
+- **What it does:** creates an empty file. `ni` is short for `New-Item`.
+- **Why I used it:** to make my files without leaving the terminal.
+- **What I saw:** the new file with a size of 0.
+
+## Run a local web server (Node)
+```powershell
+npx serve
+```
+- **What it does:** serves my folder at http://localhost:3000. Ctrl+C stops it.
+- **Why I used it:** browsers block fetch when I open the HTML file directly.
+- **What I saw:** 200 for each file it found, 404 for the missing tab icon.

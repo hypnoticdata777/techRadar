@@ -4,6 +4,7 @@ The challenges, bugs, technologies and problems I've worked through, so I can po
 
 | Date | Win | What I worked through or learned |
 |---|---|---|
+| 2026-12-31 | Built a page that reads my JSON and lists all 23 entries | fetch gets the file, and one loop builds the list no matter how many cards there are |
 | 2026-12-31 | Tested my data from the terminal with PowerShell | I can load a JSON file, count it and group it to catch typos before building any UI |
 | 2026-12-31 | Wrote 23 radar entries as JSON by hand | Keys and some values must match exactly. I fixed "Language" vs "Languages" and "moveREasons" |
 | 2026-12-31 | Kept private data out of a public repo | .gitignore goes in before the first commit, and git check-ignore proves it works |
