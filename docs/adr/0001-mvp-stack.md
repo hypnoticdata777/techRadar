@@ -10,7 +10,7 @@ Version 1 of Tech Radar is a single page with 23 cards. I need to see them, filt
 Plain HTML, CSS and JavaScript, with one JSON file, hosted on Vercel.
 
 ## Why
-I want to master the base of web development, and for the scope of ADR 1 its enough. 
+I want to master the base of web development, and it's enough for version 1.
 
 ## Trade-offs
 - I add and move cards by editing the file by hand.
