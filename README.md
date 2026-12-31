@@ -45,10 +45,10 @@ Career value decides what gets on the radar. The ring says how committed I am ri
 
 - [x] Vision, user stories and MVP cut-line
 - [x] Rings and quadrants
-- [x] First 24 entries chosen, each with a ring and a why
-- [ ] Data model
-- [ ] Stack decision, written as the first ADR
-- [ ] Entries added to this repo
+- [x] First 23 entries chosen, each with a ring and a why
+- [x] Data model
+- [x] Stack decision, written as the first ADR
+- [x] Entries added to this repo
 - [ ] Working radar (Sprint 2)
 
 ## House rule

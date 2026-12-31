@@ -1,0 +1,209 @@
+[
+    {
+        "id": "javascript",
+        "name": "JavaScript",
+        "quadrant": "Languages & Frameworks",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Adopt"}
+        ]
+    },
+    {
+        "id": "sql",
+        "name": "SQL",
+        "quadrant": "Languages & Frameworks",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Adopt"}
+        ]
+    },
+    {
+        "id": "typescript",
+        "name": "TypeScript",
+        "quadrant": "Languages & Frameworks",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Trial"}
+        ]
+    },
+    {
+        "id": "react",
+        "name": "React",
+        "quadrant": "Languages & Frameworks",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Trial"}
+        ]
+    },
+    {
+        "id": "nextjs",
+        "name": "Next.js",
+        "quadrant": "Languages & Frameworks",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Trial"}
+        ]
+    },
+    {
+        "id": "python",
+        "name": "Python",
+        "quadrant": "Languages & Frameworks",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Assess"}
+        ]
+    },
+    {
+        "id": "user-stories",
+        "name": "User stories",
+        "quadrant": "Techniques",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Adopt"}
+        ]
+    },
+    {
+        "id": "kanban",
+        "name": "Kanban",
+        "quadrant": "Techniques",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Adopt"}
+        ]
+    },
+    {
+        "id": "prototyping",
+        "name": "Prototyping",
+        "quadrant": "Techniques",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Trial"}
+        ]
+    },
+    {
+        "id": "adrs",
+        "name": "ADRs",
+        "quadrant": "Techniques",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Trial"}
+        ]
+    },
+    {
+        "id": "subdomain-classification",
+        "name": "Subdomain classification",
+        "quadrant": "Techniques",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Trial"}
+        ]
+    },
+    {
+        "id": "continuous-integration",
+        "name": "Continuous integration",
+        "quadrant": "Techniques",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Trial"}
+        ]
+    },
+    {
+        "id": "ai-agents",
+        "name": "AI agents",
+        "quadrant": "Techniques",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Assess"}
+        ]
+    },
+    {
+        "id": "domain-storytelling",
+        "name": "Domain Storytelling",
+        "quadrant": "Techniques",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Assess"}
+        ]
+    },
+    {
+        "id": "tdd",
+        "name": "TDD",
+        "quadrant": "Techniques",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Assess"}
+        ]
+    },
+    {
+        "id": "claude",
+        "name": "Claude + Claude Code",
+        "quadrant": "Tools",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Adopt"}
+        ]
+    },
+    {
+        "id": "github",
+        "name": "GitHub",
+        "quadrant": "Tools",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Adopt"}
+        ]
+    },
+    {
+        "id": "excel",
+        "name": "Excel",
+        "quadrant": "Tools",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Adopt"}
+        ]
+    },
+    {
+        "id": "figma",
+        "name": "Figma + FigJam",
+        "quadrant": "Tools",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Trial"}
+        ]
+    },
+    {
+        "id": "docker",
+        "name": "Docker",
+        "quadrant": "Tools",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Assess"}
+        ]
+    },
+    {
+        "id": "postgresql",
+        "name": "PostgreSQL (on Neon)",
+        "quadrant": "Platforms",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Trial"}
+        ]
+    },
+    {
+        "id": "vercel",
+        "name": "Vercel",
+        "quadrant": "Platforms",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Trial"}
+        ]
+    },
+    {
+        "id": "aws",
+        "name": "AWS",
+        "quadrant": "Platforms",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Assess"}
+        ]
+    }
+]
