@@ -52,3 +52,16 @@ git check-ignore -v data/radar.private.json
 - **What it does:** shows which rule hides the file.
 - **Why I used it:** to be sure before my first commit.
 - **What I saw:** `.gitignore:1`, so the rule is on line 1.
+
+## Move a file (PowerShell)
+```powershell
+Move-Item docs/adr/COMMANDS.md docs/
+```
+- **What it does:** moves a file from the first path to the second.
+- **Why I used it:** git add said "pathspec did not match any files" because my file was in the wrong folder.
+- **What I saw:** nothing, which means it worked.
+
+## Preview Markdown (VS Code)
+Press `Ctrl+Shift+V` with a .md file open.
+- **What it does:** shows the file formatted, close to how GitHub shows it.
+- **Why I used it:** to check that my wins table worked.
