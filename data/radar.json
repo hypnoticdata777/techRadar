@@ -1,0 +1,12 @@
+
+[ 
+    {   
+        "id": "javascript",
+        "name": "JavaScript",
+        "quadrant": "Languages & Frameworks",
+        "links": [],
+        "moves": [
+            { "date": "2026-12-23", "ring": "Adopt"}
+        ]
+    }
+]
